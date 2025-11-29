@@ -1,0 +1,6 @@
+body { font-family: system-ui, sans-serif; padding: 16px; }
+#board { margin-top: 12px; }
+.row { display: flex; }
+.cell { width: 28px; height: 28px; border: 1px solid #888; display:flex; align-items:center; justify-content:center; cursor: pointer; user-select:none; background: #ccc; }
+.cell.revealed { background: #eee; cursor: default; }
+.cell.mine { background: #f88; }
